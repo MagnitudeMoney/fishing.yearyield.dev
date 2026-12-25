@@ -1,0 +1,9 @@
+# Fishing
+
+What will my season bring in this year?
+
+Count by trip, whether you run the boat or crew on a share, before or after trip costs.
+
+- Not open yet. A person can ask for it at https://fishing.yearyield.dev/ and get an email when it opens.
+- Every industry: https://yearyield.dev/llms.txt
+- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
